@@ -4,8 +4,8 @@ public:
 	int data;
 	Node* next = nullptr;
 
-	Node(int dat){
-		data = dat;
+	Node(int data){
+		this->data = data;
 	}
 };
 void traverse(Node* head){
@@ -14,7 +14,13 @@ void traverse(Node* head){
 		std::cout << temp->data << " -> ";
 		temp = temp->next;
 	}
+	std::cout << nullptr;
 };
+void deleteHead(Node* head){
+	head->data = 
+	head = head->next;
+
+}
 int main(){
 	Node* a = new Node(10);
        	Node* b = new Node(20);
@@ -26,6 +32,7 @@ int main(){
 	c->next = d;
 
 	traverse(a);
+	std::cout << '\n';
 	
 	return 0;
 }
